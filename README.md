@@ -7,7 +7,7 @@ The Fourth Boon is a first-person puzzle ascent through the bunkers of a ruined 
 The story is framed by the Katha Upanishad: Nachiketa and the boons he is granted by Yama.
 
 **Watch the trailer:** [the_fourth_boon.mp4](the_fourth_boon.mp4)
-**Play it:** download [web/dist/TheFourthBoon.html](web/dist/TheFourthBoon.html) and open it in a browser. It's one self-contained file.
+**▶ Play it in your browser:** https://nachiketacharya25.github.io/the-fourth-boon-web/ (or download [web/dist/TheFourthBoon.html](web/dist/TheFourthBoon.html), one self-contained file)
 
 ## Design pillars
 

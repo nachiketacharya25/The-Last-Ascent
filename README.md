@@ -1,8 +1,8 @@
-# The Fourth Boon
+# The Last Ascent
 
 *Nothing is free. Someone always pays.*
 
-The Fourth Boon is a first-person puzzle ascent through the bunkers of a ruined Earth. You carry a hand-held **Maxwell's demon**, which pulls heat out of one place and pushes it into another. Every miracle it performs leaves heat behind, and you choose where to dump it. A record-keeping AI, **CHITRAGUPT**, watches what you do and judges whether you deserve the last ship off the planet.
+The Last Ascent is a first-person puzzle ascent through the bunkers of a ruined Earth. You carry a hand-held **Maxwell's demon**, which pulls heat out of one place and pushes it into another. Every miracle it performs leaves heat behind, and you choose where to dump it. A record-keeping AI, **CHITRAGUPT**, watches what you do and judges whether you deserve the last ship off the planet.
 
 The story is framed by the Katha Upanishad: Nachiketa and the boons he is granted by Yama.
 
@@ -47,8 +47,8 @@ web/assets/          PBR textures and an HDR sky (CC0, from Poly Haven)
 ```bash
 cd web
 npm install
-npm run build   # writes dist/TheFourthBoon.html
+npm run build   # writes dist/TheLastAscent.html
 npm test        # thermal self-check plus a scripted, scar-free solve of every chamber
 ```
 
-The full design bible (world, characters, mechanic, failure model, art and audio direction, and the roadmap) is in [THE_FOURTH_BOON_GUIDE.md](THE_FOURTH_BOON_GUIDE.md).
+The full design bible (world, characters, mechanic, failure model, art and audio direction, and the roadmap) is in [THE_LAST_ASCENT_GUIDE.md](THE_LAST_ASCENT_GUIDE.md).

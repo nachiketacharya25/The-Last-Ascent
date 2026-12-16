@@ -2805,7 +2805,7 @@ MonoBehaviour:
   lines: Then the ark carries the record. All of it, your name in it. | Your berth goes to a child from the lower levels. You stay, the ledger's last witness. | Someone always pays. This time, you chose who.
   title: SHREYAS
   subtitle: "the good  \xB7  the record travels; the witness stays"
-  credits: "THE FOURTH BOON\n\nA game by Nachiket\n\nthermodynamics: real  \xB7  the engine's cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient"
+  credits: "THE LAST ASCENT\n\nA game by Nachiket\n\nthermodynamics: real  \xB7  the engine's cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient"
 --- !u!65 &575506359
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4370,7 +4370,7 @@ MonoBehaviour:
   lines: As you ask. I will take the pages back, and you will sleep. | You will wake under another sun, light and empty, and you will not know what you were. | Sleep, Nachiket. The ship is warm.
   title: PREYAS
   subtitle: "the pleasant  \xB7  you leave in comfort and carry nothing"
-  credits: "THE FOURTH BOON\n\nA game by Nachiket\n\nthermodynamics: real  \xB7  the engine's cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient"
+  credits: "THE LAST ASCENT\n\nA game by Nachiket\n\nthermodynamics: real  \xB7  the engine's cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient"
 --- !u!65 &981392319
 BoxCollider:
   m_ObjectHideFlags: 0

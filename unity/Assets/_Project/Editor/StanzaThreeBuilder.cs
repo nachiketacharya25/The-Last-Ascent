@@ -14,7 +14,7 @@ namespace FourthBoon.EditorTools
         public const string Scene = "Stanza3_Vayu";
         static ThermalNode _sky;
 
-        [MenuItem("The Fourth Boon/Build Stanza III (Vayu)", priority = 3)]
+        [MenuItem("The Last Ascent/Build Stanza III (Vayu)", priority = 3)]
         public static void Build()
         {
             Begin(Scene, new Look

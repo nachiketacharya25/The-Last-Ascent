@@ -7,7 +7,7 @@ namespace FourthBoon
 {
     /// <summary>
     /// CHITRAGUPT's ledger: every scar and every boon, saved to one slot. There is no reload;
-    /// what is written stays written. Erase only via "The Fourth Boon > Erase Ledger (New Ascent)".
+    /// what is written stays written. Erase only via "The Last Ascent > Erase Ledger (New Ascent)".
     /// </summary>
     public static class Ledger
     {

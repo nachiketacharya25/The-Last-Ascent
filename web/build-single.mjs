@@ -1,4 +1,4 @@
-// Builds one shareable file: dist/TheFourthBoon.html with the code, three.js, textures and sky all inside.
+// Builds one shareable file: dist/TheLastAscent.html with the code, three.js, textures and sky all inside.
 // Run from web/:  npm install && npm run build
 import { build } from 'esbuild';
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -17,5 +17,5 @@ html = html.replace('<script type="module" src="src/main.js"></script>',
 if (!html.includes('window.__ASSETS')) throw new Error('index.html changed shape: main.js script tag not found');
 
 mkdirSync('dist', { recursive: true });
-writeFileSync('dist/TheFourthBoon.html', html);
-console.log(`dist/TheFourthBoon.html  ${(html.length / 1048576).toFixed(1)} MB`);
+writeFileSync('dist/TheLastAscent.html', html);
+console.log(`dist/TheLastAscent.html  ${(html.length / 1048576).toFixed(1)} MB`);

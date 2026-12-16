@@ -15,7 +15,7 @@ namespace FourthBoon
         [TextArea] public string lines = "";
         public string title = "";
         public string subtitle = "";
-        [TextArea] public string credits = "THE FOURTH BOON\n\nA game by Nachiket\n\nthermodynamics: real  ·  the engine's cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient";
+        [TextArea] public string credits = "THE LAST ASCENT\n\nA game by Nachiket\n\nthermodynamics: real  ·  the engine's cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient";
 
         static bool _chosen;
 

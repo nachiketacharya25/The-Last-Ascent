@@ -85,7 +85,7 @@ namespace FourthBoon.EditorTools
             var path = ScenePath(sceneName);
             EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene(), path);
             SyncBuildSettings();
-            Debug.Log($"[The Fourth Boon] Built {path}");
+            Debug.Log($"[The Last Ascent] Built {path}");
         }
 
         /// <summary>Build settings follow Flow.Order, for every scene that exists.</summary>

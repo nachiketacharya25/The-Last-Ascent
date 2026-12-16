@@ -12,7 +12,7 @@ namespace FourthBoon.EditorTools
     {
         public const string Scene = "Stanza1_Hima";
 
-        [MenuItem("The Fourth Boon/Build Stanza I (Hima)", priority = 1)]
+        [MenuItem("The Last Ascent/Build Stanza I (Hima)", priority = 1)]
         public static void Build()
         {
             Begin(Scene, new Look

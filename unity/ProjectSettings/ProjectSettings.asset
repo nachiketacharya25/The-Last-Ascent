@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: The Fourth Boon
+  productName: The Last Ascent
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -845,14 +845,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: The Fourth Boon
+  metroPackageName: The Last Ascent
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: The Fourth Boon
+  metroApplicationDescription: The Last Ascent
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -926,7 +926,7 @@ PlayerSettings:
   cloudProjectId: 2f3005cf-9b78-41a7-9e07-336360e32503
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: The Fourth Boon
+  projectName: The Last Ascent
   organizationId: nachiketnacharya
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0

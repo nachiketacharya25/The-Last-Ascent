@@ -16,7 +16,7 @@ namespace FourthBoon.EditorTools
     {
         public const string Scene = "Surface";
 
-        [MenuItem("The Fourth Boon/Build Surface (the Fourth Boon)", priority = 4)]
+        [MenuItem("The Last Ascent/Build Surface (the Fourth Boon)", priority = 4)]
         public static void Build()
         {
             Begin(Scene, new Look
@@ -136,7 +136,7 @@ namespace FourthBoon.EditorTools
 
         // ───────────────────────── Title ─────────────────────────
 
-        [MenuItem("The Fourth Boon/Build Title", priority = 5)]
+        [MenuItem("The Last Ascent/Build Title", priority = 5)]
         public static void BuildTitle()
         {
             Folder(Root); Folder(Root + "/Scenes"); Folder(Root + "/Settings");
@@ -195,10 +195,10 @@ namespace FourthBoon.EditorTools
 
             EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene(), ScenePath(Flow.Title));
             SyncBuildSettings();
-            Debug.Log("[The Fourth Boon] Built Title");
+            Debug.Log("[The Last Ascent] Built Title");
         }
 
-        [MenuItem("The Fourth Boon/Build Entire Game", priority = 0)]
+        [MenuItem("The Last Ascent/Build Entire Game", priority = 0)]
         public static void BuildAll()
         {
             if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
@@ -208,7 +208,7 @@ namespace FourthBoon.EditorTools
             StanzaThreeBuilder.Build();
             Build();
             EditorSceneManager.OpenScene(ScenePath(Flow.Title));
-            Debug.Log("[The Fourth Boon] Entire game built: Title, three stanzas, the Surface.");
+            Debug.Log("[The Last Ascent] Entire game built: Title, three stanzas, the Surface.");
         }
     }
 }

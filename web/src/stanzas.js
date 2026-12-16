@@ -356,7 +356,7 @@ function thirdTest(w, sky) {
 }
 
 // ═════════════════ The Surface: the fourth boon ═════════════════
-const CREDITS = 'THE FOURTH BOON\n\nA game by Nachiket\n\nthermodynamics: real  ·  the engine\'s cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient\ntextures and sky: Poly Haven, CC0';
+const CREDITS = 'THE LAST ASCENT\n\nA game by Nachiket\n\nthermodynamics: real  ·  the engine\'s cell: the one lie\nmusic: synthesized in-house, raga Bhupali over a tanpura drone\nwords of the Katha Upanishad: public domain, ancient\ntextures and sky: Poly Haven, CC0';
 
 export function buildSurface() {
   const w = new World('surface', { title: 'THE SURFACE', subtitle: 'the fourth boon', light: rgb(1, 0.8, 0.6), fog: rgb(0.85, 0.62, 0.45), fogDistance: 140, sky: true, sa: 130.81 });

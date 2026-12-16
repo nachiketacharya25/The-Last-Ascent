@@ -6,25 +6,25 @@ namespace FourthBoon.EditorTools
 {
     public static class FourthBoonTools
     {
-        [MenuItem("The Fourth Boon/Erase Ledger (New Ascent)", priority = 20)]
+        [MenuItem("The Last Ascent/Erase Ledger (New Ascent)", priority = 20)]
         public static void EraseLedger()
         {
             if (!EditorUtility.DisplayDialog("Erase the ledger?",
                 "Every scar and boon is forgotten. This is the only way to undo a scar.", "Erase", "Keep")) return;
             Ledger.Erase();
-            Debug.Log("[The Fourth Boon] Ledger erased: " + Ledger.SavePath);
+            Debug.Log("[The Last Ascent] Ledger erased: " + Ledger.SavePath);
         }
 
         /// <summary>
         /// Checks the thermodynamics the whole game rests on. Menu item, or batch:
         /// -executeMethod FourthBoon.EditorTools.FourthBoonTools.SelfCheck
         /// </summary>
-        [MenuItem("The Fourth Boon/Run Thermal Self-Check", priority = 40)]
+        [MenuItem("The Last Ascent/Run Thermal Self-Check", priority = 40)]
         public static void SelfCheck()
         {
             if (EditorApplication.isPlaying)
             {
-                Debug.LogWarning("[The Fourth Boon] Stop Play mode before running the thermal self-check.");
+                Debug.LogWarning("[The Last Ascent] Stop Play mode before running the thermal self-check.");
                 return;
             }
             var savedNodes = new System.Collections.Generic.List<ThermalNode>(ThermalNode.All);
@@ -71,7 +71,7 @@ namespace FourthBoon.EditorTools
                 double ratio = 330.0 / 273.15 - 1.0;
                 Expect(Math.Abs(ratio - 0.2081) < 1e-3, "Carnot cost at 0 C is ~20.8%", ref checks);
 
-                Debug.Log($"[The Fourth Boon] Thermal self-check passed ({checks} checks).");
+                Debug.Log($"[The Last Ascent] Thermal self-check passed ({checks} checks).");
             }
             finally
             {

@@ -28,7 +28,7 @@ namespace FourthBoon
             scaler.matchWidthOrHeight = 0.5f;
             var root = canvasGo.transform;
 
-            Label(root, "THE FOURTH BOON", 86, new Vector2(0, 250), FontStyle.Normal, new Color(0.95f, 0.92f, 0.86f));
+            Label(root, "THE LAST ASCENT", 86, new Vector2(0, 250), FontStyle.Normal, new Color(0.95f, 0.92f, 0.86f));
             Label(root, "Three boons were given. The fourth must be asked for.", 26, new Vector2(0, 170), FontStyle.Italic, new Color(0.8f, 0.78f, 0.72f));
 
             bool journey = Ledger.HasJourney && Ledger.Scene != Flow.Title;

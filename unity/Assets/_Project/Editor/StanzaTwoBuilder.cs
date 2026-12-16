@@ -14,7 +14,7 @@ namespace FourthBoon.EditorTools
         public const string Scene = "Stanza2_Lauha";
         static Material _smoke;
 
-        [MenuItem("The Fourth Boon/Build Stanza II (Lauha)", priority = 2)]
+        [MenuItem("The Last Ascent/Build Stanza II (Lauha)", priority = 2)]
         public static void Build()
         {
             Begin(Scene, new Look
